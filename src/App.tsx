@@ -1,6 +1,8 @@
 import "./App.css";
 import logo from "./assets/logo.svg";
 import heroImage from "/hero-mobile.jpg";
+import iconArrow from "./assets/icon-arrow.svg"
+import iconError from "./assets/icon-error.svg"
 import { useState } from "react";
 
 function App() {
@@ -61,7 +63,10 @@ function App() {
                             className={`email-input ${error ? "error" : ""}`}
                             maxLength={25}
                         />
-                        <button type="submit">&#62;</button>
+                        <button type="submit">
+                            <img src={iconArrow} alt="iconArrow" />
+                        </button>
+                        {error ? <img className="error-icon" src={iconError} alt="iconError" /> : ""}
                     </form>
                     <span className="error-text">{error}</span>
                 </div>

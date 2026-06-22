@@ -54,13 +54,15 @@ button {
     color: white;
     left: 80%;
     position: absolute;
-    padding: 1em;
+    padding: 0.75em;
     border-radius: 30px;
     width: 20%;
     border: 1px solid hsl(0, 80%, 86%);
     background: linear-gradient(135deg, hsl(0, 80%, 86%), hsl(0, 74%, 74%));
+    transition: 0.3s;
 }
 button:hover {
+    box-shadow: 1px 1px 10px 2px hsl(0, 76%, 71%);
     background: linear-gradient(135deg, hsl(0, 80%, 86%), hsl(0, 80%, 86%));
 }
 .error-text {
@@ -70,6 +72,13 @@ button:hover {
     font-size: 12px;
     min-height: 1em;
     padding: 0 1em;
+}
+.error-icon {
+    position: relative;
+    width: 30px;
+    height: 30px;
+    right: 100px;
+    top: 10px;
 }
 .email-input:focus-visible,
 button:focus-visible {
