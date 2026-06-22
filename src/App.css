@@ -1,0 +1,105 @@
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+    padding-top: 5em;
+}
+.attribution a {
+    color: hsl(228, 45%, 44%);
+    font-size: 0.6875rem;
+}
+header {
+    display: flex;
+    justify-content: start;
+    margin: 2em auto;
+    width: min(100% - 1em, 45ch);
+}
+main {
+    margin: auto;
+}
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    margin: auto;
+    width: min(100% - 1em, 45ch);
+}
+.word,
+h1 span {
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 70px;
+    color: hsl(0, 6%, 24%);
+    letter-spacing: 0.2em;
+}
+.word {
+    font-weight: 300;
+    color: hsl(0, 36%, 70%);
+}
+p {
+    color: hsl(0, 36%, 70%);
+    line-height: 1.8em;
+}
+form {
+    display: flex;
+    position: relative;
+}
+.email-input {
+    color: hsl(0, 6%, 24%);
+    padding: 1em;
+    border-radius: 30px;
+    width: 100%;
+    border: 1px solid hsl(0, 80%, 86%);
+}
+button {
+    color: white;
+    left: 80%;
+    position: absolute;
+    padding: 1em;
+    border-radius: 30px;
+    width: 20%;
+    border: 1px solid hsl(0, 80%, 86%);
+    background: linear-gradient(135deg, hsl(0, 80%, 86%), hsl(0, 74%, 74%));
+}
+button:hover {
+    background: linear-gradient(135deg, hsl(0, 80%, 86%), hsl(0, 80%, 86%));
+}
+.error-text {
+    color: hsl(0, 93%, 68%);
+    position: relative;
+    top: -20px;
+    font-size: 12px;
+    min-height: 1em;
+    padding: 0 1em;
+}
+.email-input:focus-visible,
+button:focus-visible {
+    outline: 1px solid hsl(0, 80%, 86%);
+}
+.error:focus-visible,
+.error {
+    outline: 1px solid hsl(0, 93%, 68%);
+    border: 1px solid hsl(0, 93%, 68%);
+}
+.hero-image {
+    display: none;
+}
+@media (max-width: 500px) {
+    main {
+        text-align: center;
+    }
+    h1 span,
+    h1 .word {
+        font-size: 42px;
+    }
+    .wrapper {
+        position: relative;
+    }
+    .hero-image {
+        position: relative;
+        display: block;
+        width: 100%;
+    }
+    .hero-image img {
+      width: 100%;
+    }
+}
